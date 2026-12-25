@@ -1336,7 +1336,7 @@ wheels = [
 
 [[package]]
 name = "mplhep"
-version = "1.3.3"
+version = "1.4.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "matplotlib" },
@@ -1344,9 +1344,9 @@ dependencies = [
     { name = "numpy" },
     { name = "uhi" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/d4/13/4e6c72db7f938d5a00a17809dd82237fa93e47f2ccf29020993b8d454026/mplhep-1.3.3.tar.gz", hash = "sha256:a7d0ec076b0136544f5d3b658948df68990673824d0aeda7bfa8d2fba9f8c34c", size = 4857782, upload-time = "2026-08-15T07:32:12.68Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/86/da/b544967321a49143809d14e8126abaea530a2084e881aa36eb5d389c1217/mplhep-1.4.0.tar.gz", hash = "sha256:d36161a4e6311f3b85268cb77350e5ef4e45f35e25e1936ebae964bcf8c1bc8f", size = 4860078, upload-time = "2026-12-01T09:56:07.862Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/bf/4e/cf1700cf7caa92f3fc492d35558e5a0b928b8d24bdf7340023a1c4b7e4cf/mplhep-1.3.3-py3-none-any.whl", hash = "sha256:d2fae11a1f1f57946895cf89800e0ac16c03ed4de4d4a76a4bd2d2ff6052ae7e", size = 93749, upload-time = "2026-08-15T07:32:10.505Z" },
+    { url = "https://files.pythonhosted.org/packages/42/65/976f1a4e57c218bd2517531c32729acff40154e0a53c7b4a13f8ff9b49c1/mplhep-1.4.0-py3-none-any.whl", hash = "sha256:a461b7890e27e9d3ce4c49be9f374d4d241aebecc9bc1a68b93b778612af2980", size = 93759, upload-time = "2026-12-01T09:56:06.208Z" },
 ]
 
 [[package]]
