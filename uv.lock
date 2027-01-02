@@ -1967,7 +1967,7 @@ wheels = [
 
 [[package]]
 name = "uproot"
-version = "5.7.8"
+version = "5.7.9"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "awkward" },
@@ -1977,9 +1977,9 @@ dependencies = [
     { name = "packaging" },
     { name = "xxhash" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ab/6f/181c911e5f1a04943fcdd95c97a1b30451ade6cb679873d59d71ecc95f48/uproot-5.7.8.tar.gz", hash = "sha256:773572233b7bc58b62e90678d28fc4a42ddca4675146afec0c7a182e0107d168", size = 1384115, upload-time = "2026-11-24T14:46:01.432Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/41/e6/e72a02b230b1d63ca5e42b0ef3eecc3bada66c046e88406e6055c76b6403/uproot-5.7.9.tar.gz", hash = "sha256:8da40eb74b3d6b5bbd22b2c17f96ed94c0e1241f57991c6f941954032beeec6e", size = 1385069, upload-time = "2026-12-08T21:00:20.978Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b4/21/255a0781e5ef952814e59397a1046bc15875c8131bb2def6415c07736ad0/uproot-5.7.8-py3-none-any.whl", hash = "sha256:fd02b8b06a064032c18db456fe4b9ef9226c44362b47dee791148b9c3b5ea078", size = 479536, upload-time = "2026-11-24T14:45:59.433Z" },
+    { url = "https://files.pythonhosted.org/packages/94/1c/178b608b8e9b7863a50d324bdfe52598fa1b47908acb6feb8d3e92c34a2a/uproot-5.7.9-py3-none-any.whl", hash = "sha256:26980a48cf60844cc35cc7ed749e097b4a53268b572fd17ae2e2e9668016e434", size = 479544, upload-time = "2026-12-08T21:00:18.32Z" },
 ]
 
 [[package]]
